@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Portfolio of Sri Lakshmi Sivani — Computer Science and Data Science student interested in software development, AI and data science.">
+<title>Sri Lakshmi Sivani | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#edf2ff;--muted:#a8b4ca;--paper:#0b1020;--white:#121a2e;--line:#26324a;--lav:#17213b;--blue:#14283b;--peach:#302033;--yellow:#2c2a1b;--violet:#a78bfa;--orange:#f0a36b;--green:#19352f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,88%);margin:auto}
+header{height:74px;position:sticky;top:0;z-index:10;background:rgba(11,16,32,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 6%}
+.brand{font:800 25px Manrope,sans-serif;letter-spacing:-1px}.brand span{color:var(--violet)}
+nav{display:flex;align-items:center;gap:24px}nav a{font-size:13px;color:#5d6c7d}nav a:hover{color:var(--violet)}.nav-cta{padding:10px 15px;border:1px solid #d9d2e7;border-radius:9px;color:#69578f}
+.menu{display:none;border:0;background:none;font-size:24px;color:var(--ink)}
+.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;position:relative;padding:65px 0 96px}
+.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:700;color:#7a69a4}.hello{font-size:19px;color:var(--muted);margin:36px 0 6px}
+h1{font:800 clamp(52px,7vw,82px)/1.05 Manrope,sans-serif;letter-spacing:-4px;margin:0;color:var(--ink)}h1 span{color:#8875b7}
+.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:490px;margin:22px 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:9px;font-size:13px;font-weight:700;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px #29313c12}.primary{background:var(--violet);color:white}.soft{background:var(--lav);color:#65528d}
+.socials{display:flex;align-items:center;gap:18px;margin-top:34px;color:#6d7b8a;font-size:12px}.socials a{font-weight:700;color:#75659c}.hero-art{height:460px;display:flex;align-items:center;justify-content:center;position:relative}
+.photo-wrap{width:min(335px,76%);height:405px;overflow:hidden;border-radius:45% 45% 18px 18px;background:#e8e1ef;position:relative;z-index:2;box-shadow:0 25px 80px #0008;border:1px solid #ffffff1c}.photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.blob{position:absolute;border-radius:50%}.blob.lav{width:390px;height:390px;background:var(--lav);right:4%;top:16px}.blob.orange{width:110px;height:110px;background:var(--peach);right:0;bottom:16px}
+.photo-caption{position:absolute;z-index:3;bottom:20px;left:3%;background:#17213b;padding:12px 15px;border-radius:10px;border:1px solid var(--line);font-size:12px;color:#6b6383;box-shadow:0 8px 25px #29313c10}
+.scroll{position:absolute;bottom:29px;left:0;color:#8a95a1;font-size:10px;letter-spacing:1.5px}
+section.content{padding:88px 0 32px}.heading{max-width:650px;margin-bottom:36px}.heading h2{font:800 clamp(30px,4vw,42px)/1.2 Manrope,sans-serif;letter-spacing:-1.5px;margin:11px 0;color:var(--ink)}.heading p{font-size:15px;line-height:1.7;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px}.about-text p{font-size:15px;line-height:1.9;color:var(--muted);margin:0 0 17px}.text-link{display:inline-flex;gap:7px;color:var(--violet);font-size:13px;font-weight:700;margin-top:8px}
+.facts{background:#131d33;border-radius:14px;padding:12px 24px}.fact{display:flex;align-items:center;gap:15px;padding:18px 0;border-bottom:1px solid #e3deeb}.fact:last-child{border:0}.fact b,.fact span{display:block}.fact b{font-size:14px}.fact span{font-size:12px;color:#7a8794;margin-top:4px}.fact .symbol{width:35px;height:35px;display:grid;place-items:center;background:#fff;border-radius:10px;color:#7967a5}
+.skills-band{background:linear-gradient(180deg,transparent,#f5f3f8 28%,#f5f3f8 88%,transparent);padding:88px 6% 58px}.skills-band .heading,.skills-grid{max-width:1120px;margin-left:auto;margin-right:auto}.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.skill{padding:22px 19px;border-radius:13px;min-height:180px}.skill:nth-child(1){background:var(--peach)}.skill:nth-child(2){background:var(--lav)}.skill:nth-child(3){background:var(--blue)}.skill:nth-child(4){background:var(--yellow)}.skill h3{font:700 15px Manrope;margin:0 0 17px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:11px;color:#586779;background:#ffffffc4;border:1px solid #ffffffd5;padding:6px 9px;border-radius:6px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{padding:24px;border:1px solid #ece9e3;border-radius:14px;background:#121a2e;min-height:315px;display:flex;flex-direction:column}.project:nth-child(1){background:#171c2e}.project:nth-child(2){background:#171b30}.project:nth-child(3){background:#132337}.project-top{display:flex;justify-content:space-between;gap:10px;font-size:10px;letter-spacing:1px;color:#8a95a1;font-weight:700}.project h3{font:700 20px/1.35 Manrope;margin:24px 0 11px;letter-spacing:-.4px}.project p{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 12px}.role{font-size:11px!important;color:#8a70a9!important;font-weight:700}.project .tags{margin:0 0 18px}.project-link{margin-top:auto;padding-top:14px;border-top:1px solid #e9e5e0;font-size:12px;font-weight:700;color:#71609b}
+.credentials{display:grid;grid-template-columns:1fr 1fr;gap:24px}.cert-list{display:grid;gap:12px}.cert{display:flex;align-items:center;gap:13px;padding:17px;border-radius:12px;background:#1b2438}.cert:nth-child(2){background:#17283b}.cert:nth-child(3){background:#202039}.cert-mark{width:40px;height:40px;display:grid;place-items:center;background:#ffffffc9;border-radius:10px;color:var(--violet);font-weight:800}.cert h3{font:700 14px Manrope;margin:0 0 4px}.cert p{font-size:11px;color:var(--muted);margin:0}.cert small{display:block;color:#806ba7;margin-top:5px;font-size:11px;font-weight:700}.cert a{margin-left:auto;color:#806ba7;font-weight:700}
+.achievements{background:#f1eef6;padding:23px;border-radius:13px}.achievements h3{font:700 17px Manrope;margin:0 0 12px}.achievement{display:flex;gap:13px;padding:12px 0;border-bottom:1px solid #e2ddeb}.achievement:last-child{border:0}.achievement strong{font-size:11px;color:#8b78b8}.achievement p{font-size:12px;line-height:1.6;color:#626f7e;margin:0}
+.note{font-size:11px;color:#87929e;margin-top:15px}
+.experience{display:grid;grid-template-columns:180px 1fr;gap:27px;padding:27px;border:1px solid var(--line);background:#121a2e;border-radius:14px}.date{font-size:11px;letter-spacing:1px;font-weight:700;color:#806ba7}.exp-title{display:flex;justify-content:space-between;gap:15px}.exp-title h3{font:700 19px Manrope;margin:0 0 5px}.exp-title p{font-size:12px;color:#7a8794;margin:0}.badge{background:#e7f0e7;color:#52745a;padding:7px 10px;border-radius:20px;font-size:10px;font-weight:700;height:max-content}.exp-body ul{padding-left:18px;color:#667587;font-size:13px;line-height:1.8;margin:18px 0}.exp-body .tags{margin-bottom:14px}
+.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.activity{padding:23px;border-radius:13px;min-height:194px}.activity:nth-child(1){background:var(--blue)}.activity:nth-child(2){background:var(--yellow)}.activity:nth-child(3){background:var(--peach)}.activity .num{font-size:11px;font-weight:700;color:#8a79ad}.activity h3{font:700 17px Manrope;margin:23px 0 9px}.activity p{font-size:13px;line-height:1.7;color:#667587;margin:0}
+.social-update{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:23px;padding:24px 26px;border:1px solid #eae5ee;border-radius:13px;background:#141d32}.social-update h3{font:700 18px Manrope;margin:7px 0}.social-update p{font-size:12px;color:#727f8d;margin:0}
+.contact{margin-top:90px;background:#151e34;padding:74px 0;text-align:center}.contact h2{font:800 clamp(34px,5vw,52px)/1.15 Manrope;letter-spacing:-1.8px;margin:14px 0}.contact p{font-size:14px;color:#6d7a88;margin:0 auto 24px}.contact-links{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:37px}.contact-links a{font-size:12px;color:#6b6383;font-weight:600}
+footer{width:min(1120px,88%);margin:auto;min-height:85px;display:flex;align-items:center;justify-content:space-between;gap:15px}footer p,footer span{font-size:11px;color:#87929e}
+@media(max-width:900px){nav{gap:13px}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:32px}.hero{min-height:590px}.photo-wrap{height:360px}}
+@media(max-width:680px){header{height:66px}.menu{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--paper);padding:18px 6%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}nav.open{display:flex}.hero{grid-template-columns:1fr;padding:52px 0 82px;gap:22px}.hero-art{height:375px;grid-row:1}.photo-wrap{height:340px;width:255px}.blob.lav{width:305px;height:305px;right:calc(50% - 152px)}.blob.orange{right:12%;bottom:8px}.photo-caption{left:6%;bottom:5px}.hero-copy{grid-row:2}.hello{margin-top:5px}h1{font-size:59px}.scroll{bottom:22px}section.content{padding:73px 0 26px}.about-grid,.credentials{grid-template-columns:1fr}.skills-band{padding:73px 6% 45px}.projects{grid-template-columns:1fr}.experience{grid-template-columns:1fr;gap:13px}.exp-title{flex-direction:column}.activity-grid{grid-template-columns:1fr}.activity{min-height:unset}.social-update{align-items:flex-start;flex-direction:column}.contact{margin-top:70px;padding:58px 0}.contact-links{gap:16px}footer{padding:18px 0;flex-wrap:wrap}footer p{order:3;width:100%;margin:0}}
+@media(max-width:420px){h1{font-size:51px}.skills-grid{grid-template-columns:1fr}.project{padding:20px}.heading h2{font-size:31px}.socials{gap:12px}}
+</style>
+<style>
+:root{--paper:#190b13;--ink:#fff3f0;--muted:#c5aeb5;--line:#593342;--lav:#3b1d2a;--blue:#252039;--peach:#542b39;--yellow:#493022;--violet:#e7a0b3}
+html,body{background:#190b13!important;color:#fff3f0}body{background:radial-gradient(ellipse at 78% 4%,#542437 0,transparent 38%),radial-gradient(ellipse at 5% 48%,#321727 0,transparent 35%),#190b13!important}
+header{background:rgba(25,11,19,.96)!important;border-bottom:1px solid #593342!important}nav a{color:#d0b8c0}.brand span,h1 span,.eyebrow{color:#f0a8bb}
+h1{color:#fff5f2}.lead,.hello{color:#d2bac2}.btn.primary{background:linear-gradient(120deg,#a63d5c,#d56a83);color:white}.btn.soft{background:#321725;color:#f5dce4;border:1px solid #754054}
+.socials,.socials a{color:#e2a9b9}.hero-art{background:radial-gradient(circle at 52% 48%,#542437 0,#542437 32%,transparent 33%);border-radius:36px}
+.photo-wrap{width:min(350px,78%);height:420px;border-radius:30px 30px 100px 30px;border:6px solid #f3dce2;background:#432331;box-shadow:0 24px 75px #05020899;transform:none!important;filter:none!important}
+.photo-wrap img{object-position:center 20%;transform:none!important;filter:none!important}.blob.lav{background:#6c3047}.blob.orange{background:#b66b61}.photo-caption{background:#321725;color:#f6dce4;border:1px solid #754054}
+h1.full-name{font-size:clamp(42px,5.8vw,76px);letter-spacing:-2.8px;line-height:1.08;max-width:100%;white-space:normal;overflow-wrap:normal}
+.heading h2{color:#fff3f0}.heading p,.about-text p{color:#c5aeb5}.facts,.experience,.social-update{background:#28121d;border:1px solid #593342;box-shadow:0 12px 35px #0003}.fact{border-bottom-color:#593342}.fact .symbol{background:#4b2636;color:#f0b3c3}
+.skills-band{background:linear-gradient(180deg,#21101a,#2c1522 50%,#21101a)!important}.skill{border:1px solid #684052;box-shadow:0 12px 30px #0003}.skill:nth-child(1){background:#42202f}.skill:nth-child(2){background:#302039}.skill:nth-child(3){background:#1f3038}.skill:nth-child(4){background:#3c2b25}.skill h3{color:#fff0f2}.tag{background:#4a2a39;color:#f3dce3;border-color:#75485a}
+.project{background:#28121d!important;border:1px solid #684052;box-shadow:0 12px 32px #0004}.project:hover{box-shadow:0 22px 44px #0007}.project h3{color:#fff3f0}.project p{color:#c5aeb5}.project-top{color:#e7a3b6}.project-link{color:#f0b3c3;border-top-color:#593342}.project-actions .demo-link{color:#a5e1c9}.linkedin-project{color:#a9caff}
+.project-tools .filter{background:#28121d;color:#e8cbd4;border-color:#684052}.project-tools .filter.active,.project-tools .filter:hover{background:#a63d5c;color:white;border-color:#d56a83}.project-search{background:#28121d;color:white;border-color:#684052}
+.cert{background:#28121d!important;border:1px solid #593342}.cert h3{color:#fff0f2}.cert p{color:#c5aeb5}.cert small{color:#e6a0b3}.cert-mark{background:#4a2636;color:#f3b4c5}.achievements{background:#321725;border:1px solid #684052}.achievements h3{color:white}.achievement{border-bottom-color:#684052}.achievement p{color:#e1cbd1}
+.date{color:#e6a0b3}.activity{border:1px solid #684052;box-shadow:0 10px 26px #0003}.activity:nth-child(1){background:#24323a}.activity:nth-child(2){background:#493022}.activity:nth-child(3){background:#542b39}.activity h3{color:#fff0f2}.activity p{color:#e0cbd1}
+.social-update{background:#28121d!important}.contact{background:linear-gradient(125deg,#3a1528,#6b2b43);color:white}.contact p{color:#f0d7df}.contact .eyebrow{color:#ffc2d0}.contact-links a{color:#ffe0e8}footer p,footer span{color:#c5aeb5}.back-top{background:#9f3c59;border:1px solid #d87994}a:hover{color:#ffd2dc}::selection{background:#a63d5c;color:white}
+@media(max-width:680px){h1.full-name{font-size:clamp(38px,11vw,56px);letter-spacing:-1.8px}.photo-wrap{height:340px;width:255px;border-radius:24px 24px 70px 24px}.skills-band{background:#24121c!important}}
+</style>
+<style id="calm-burgundy-refresh">
+:root{
+ --paper:#f3e8eb;--ink:#35232a;--muted:#75616a;--line:#e3cdd4;
+ --lav:#f0dfe5;--blue:#e9dce1;--peach:#f5e3df;--yellow:#f3e9df;
+ --violet:#95566b;--orange:#bd817f;--green:#e2eee7;
+}
+html,body{background:#f3e8eb!important;color:#35232a}
+body{background:linear-gradient(135deg,#f5ecee 0%,#f0e3e7 55%,#f7eeee 100%)!important}
+header{background:rgba(248,241,243,.96)!important;border-bottom:1px solid #e3cdd4!important}
+.brand span,h1 span,.eyebrow{color:#95566b}
+nav a{color:#725e67}nav a:hover,a:hover{color:#95566b}
+h1,.heading h2{color:#35232a}
+.hello,.lead,.heading p,.about-text p{color:#75616a}
+.btn.primary{background:#95566b;color:#fff}
+.btn.soft{background:#fff9fa;color:#754253;border:1px solid #e3cdd4}
+.socials,.socials a{color:#895166}
+.hero-art{background:radial-gradient(circle at 52% 48%,#ead5dc 0,#ead5dc 32%,transparent 33%)}
+.photo-wrap{background:#ead5dc;border:6px solid #fffaf9;box-shadow:0 20px 55px #6b3b4b20}
+.blob.lav{background:#dfc0cb}.blob.orange{background:#e8c3b4}
+.photo-caption{background:#fff9fa;color:#684c57;border:1px solid #ead8de}
+.facts,.experience,.social-update{background:#fff9fa;border:1px solid #e7d5db;box-shadow:0 10px 28px #5733420b}
+.fact{border-bottom-color:#eadde1}.fact .symbol{background:#f1e2e7;color:#95566b}
+.skills-band{background:linear-gradient(180deg,#f0e3e7,#ead9df 50%,#f0e3e7)!important}
+.skill{border:1px solid #e5cfd6;box-shadow:0 8px 22px #5733420a}
+.skill:nth-child(1){background:#f7e9e5}.skill:nth-child(2){background:#f0e3e8}
+.skill:nth-child(3){background:#e8e9e5}.skill:nth-child(4){background:#f2e9df}
+.skill h3{color:#49313b}.tag{background:#fffaf9;color:#715763;border-color:#ead8de}
+.project{background:#fffaf9!important;border:1px solid #e6d4da;box-shadow:0 10px 26px #5733420c}
+.project:hover{box-shadow:0 18px 36px #57334216}
+.project-top{color:#95566b}.project h3{color:#3e2b34}.project p{color:#75616a}
+.project-link{color:#95566b;border-top-color:#eadde1}
+.project-tools .filter{background:#fff9fa;color:#725c66;border-color:#e3cdd4}
+.project-tools .filter.active,.project-tools .filter:hover{background:#95566b;color:#fff;border-color:#95566b}
+.project-search{background:#fff9fa;color:#35232a;border-color:#e3cdd4}
+.project-count,.note{color:#806c75}
+.credentials{display:block}
+.cert-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cert{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:20px;min-height:176px;border-radius:15px;background:#fffaf9!important;border:1px solid #e6d4da;box-shadow:0 8px 22px #5733420a}
+.cert-mark{width:42px;height:42px;background:#f0dfe5;color:#95566b;border-radius:12px}
+.cert h3{color:#49313b;font-size:14px;line-height:1.4}
+.cert p{color:#806c75}.cert small{color:#95566b}
+.cert a{margin:0;margin-top:auto;color:#95566b;font-size:12px}
+.achievements{margin-top:22px;background:#ead9df;border:1px solid #dfc5ce}
+.achievements h3{color:#49313b}.achievement{border-bottom-color:#dfc5ce}.achievement p{color:#6e5962}
+.date{color:#95566b}.badge{background:#e2eee7;color:#47745d}
+.activity{border:1px solid #e6d4da;box-shadow:0 8px 22px #5733420a}
+.activity:nth-child(1){background:#e9e6e3}.activity:nth-child(2){background:#f3e8df}.activity:nth-child(3){background:#eedde3}
+.activity h3{color:#49313b}.activity p{color:#75616a}
+.social-update{background:#fffaf9!important}
+.contact{background:#8e5267;color:#fff}
+.contact p{color:#f6e9ed}.contact .eyebrow{color:#f7dce4}.contact-links a{color:#fff0f3}
+footer p,footer span{color:#806c75}.back-top{background:#95566b;border:1px solid #b77b8e}
+.scroll-progress{background:linear-gradient(90deg,#95566b,#c58a9a)}
+::selection{background:#95566b;color:#fff}
+@media(max-width:900px){.cert-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.cert-list{grid-template-columns:1fr}.skills-band{background:#f0e3e7!important}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="#home"><svg class="brand-flower" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 24C12 20 11 9 18 6c6 3 8 10 6 18Zm0 0C21 12 29 4 36 9c1 7-5 13-12 15Zm0 0c12-6 21 0 18 8-6 4-14 0-18-8Zm0 0c6 12 0 21-8 18-4-6 0-14 8-18Zm0 0C12 30 4 24 9 17c7-1 13 5 15 7Z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="24" cy="24" r="3" fill="#e99caf"/></svg><span class="brand-name">Sri Lakshmi Sivani</span></a><button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#credentials">Credentials</a><a href="#experience">Experience</a><a href="#activities">Activities</a><a href="#contact">Contact</a><a class="nav-cta" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></nav></header>
+<main>
+<div class="wrap hero" id="home"><div class="hero-copy"><div class="eyebrow">COMPUTER SCIENCE & DATA SCIENCE</div><p class="hello">Hello, I'm</p><h1 class="full-name">Sri Lakshmi Sivani</h1><p class="lead">I enjoy building useful software, exploring artificial intelligence, and turning ideas into practical solutions.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn soft" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div><div class="socials"><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/dadisrilakshmisivani-lang" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:dadisrilakshmisivani@gmail.com">Email</a><span>Vijayawada, India</span></div></div>
+<div class="hero-art"><div class="hero-flower" aria-hidden="true"><svg viewBox="0 0 220 330"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M112 324C95 263 129 212 145 161c15-47 2-95 28-139M132 221c-42-18-72-8-90 20 32 7 62-1 90-20Zm10-34c35-28 62-24 78-4-24 19-50 21-78 4Zm13-59c-31-22-38-49-23-72 24 18 31 42 23 72Zm8-49c31-10 45-29 39-52-26 8-39 25-39 52ZM98 277c-31-4-52 9-58 31 25 5 46-6 58-31Zm39-87c-8-32 3-54 26-63 9 25-1 48-26 63Z"/><path d="M48 241c-13-18-11-36 5-48 15 15 13 32-5 48Zm118-119c-16-19-14-37 3-49 14 16 12 33-3 49Zm-34 100c20-25 43-28 61-10-15 21-36 25-61 10Z"/></g><g fill="#a95e77" fill-opacity=".42" stroke="#e99caf" stroke-width="1.2"><path d="M171 84c-25-10-26-33-7-42 18 9 19 27 7 42Zm0 0c-7-27 8-43 26-35 6 20-7 34-26 35Zm0 0c25-13 44-2 39 17-19 12-34 3-39-17Zm0 0c18 22 10 42-10 42-14-15-8-33 10-42Zm0 0c-28 4-40-13-28-29 20-2 31 10 28 29Z"/></g><circle cx="171" cy="84" r="3" fill="#f2c2cd"/></svg></div><div class="blob lav"></div><div class="blob orange"></div><div class="photo-wrap" id="portraitCard"><img src="/profile.webp" alt="Portrait of Sri Lakshmi Sivani"></div><div class="photo-caption">Curious mind. Continuous learner.</div></div><a class="scroll" href="#about">SCROLL TO EXPLORE ↓</a></div>
+<section class="content wrap" id="about"><div class="heading"><div class="eyebrow">A LITTLE ABOUT ME</div><h2>Learning, building & growing.</h2><p>A quick introduction to my academic journey and the areas I'm excited to explore.</p></div><div class="about-grid"><div class="about-text"><p>I'm a Computer Science and Engineering student specializing in Data Science at Prasad V. Potluri Siddhartha Institute of Technology, Vijayawada. I enjoy understanding how technology works and applying that knowledge to build practical solutions.</p><p>My interests span software development, artificial intelligence, generative AI, data analytics and problem-solving. I value curiosity, thoughtful engineering and continuous learning.</p><a class="text-link" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">Follow my professional journey ↗</a></div><div class="facts"><div class="fact"><span class="symbol">ED</span><div><b>B.Tech · Data Science</b><span>PVPSIT, Vijayawada · 2023–Present</span></div></div><div class="fact"><span class="symbol">★</span><div><b>9.64 / 10</b><span>Academic CGPA</span></div></div><div class="fact"><span class="symbol">⌖</span><div><b>Vijayawada, India</b><span>Andhra Pradesh</span></div></div></div></div></section>
+<section class="skills-band" id="skills"><div class="heading"><div class="eyebrow">WHAT I WORK WITH</div><h2>Skills & technologies.</h2><p>A growing toolkit across programming, software development and data-focused technologies.</p></div><div class="skills-grid"><article class="skill"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">JavaScript</span></div></article><article class="skill"><h3>AI & Data Science</h3><div class="tags"><span class="tag">Generative AI</span><span class="tag">RAG</span><span class="tag">Machine Learning</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Power BI</span></div></article><article class="skill"><h3>Web & Backend</h3><div class="tags"><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">Tailwind CSS</span></div></article><article class="skill"><h3>Databases & Core CS</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span><span class="tag">Computer Networks</span></div></article></div></section>
+<section class="content wrap" id="projects"><div class="heading"><div class="eyebrow">SELECTED WORK</div><h2>Projects I've built.</h2><p>Explore my work across AI, software development and data analytics.</p></div><div class="project-tools"><div class="filter-row"><button class="filter active" data-filter="all">All projects · 9</button><button class="filter" data-filter="ai">AI & ML</button><button class="filter" data-filter="web">Web development</button><button class="filter" data-filter="data">Data & analytics</button></div><input id="projectSearch" class="project-search" type="search" placeholder="Search projects..." aria-label="Search projects"></div><div class="projects" id="projectGrid"><article class="project" data-category="web"><div class="project-visual visual-pricing"><div class="mock-window"><i></i><i></i><i></i><b>Choose your plan</b><div class="mock-price"><strong>₹499</strong><span>/ month</span></div><div class="mock-pill">Monthly　↔　Yearly</div></div></div><div class="project-top"><span>01 / FEATURED</span><span>Frontend</span></div><h3>Interactive Pricing Components</h3><p>A frontend UI component experiment that uses a toggle to switch between pricing options.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Frontend</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/pricing-components-with-toggle" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="web"><div class="project-visual visual-complaints"><div class="mock-window"><div class="mock-sidebar"></div><div class="mock-content"><b>Complaint dashboard</b><div class="mock-statrow"><i></i><i></i><i></i></div><div class="mock-lines"></div><div class="mock-lines short"></div></div></div></div><div class="project-top"><span>02 / FEATURED</span><span>Web application</span></div><h3>Online Complaints Management</h3><p>An online complaints management application for submitting and tracking complaints.</p><div class="tags"><span class="tag">Web application</span><span class="tag">Complaint management</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/Online-Complaints" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="ai"><div class="project-visual visual-threat"><div class="mock-window"><b>THREATIQX / SOC OVERVIEW</b><div class="threat-score">87<span> HIGH RISK</span></div><div class="threat-bars"><i></i><i></i><i></i><i></i></div><small>Alert intelligence · Risk analysis</small></div></div><div class="project-top"><span>03 / FEATURED</span><span>AI · Cybersecurity</span></div><h3>ThreatIQX — SOC Enhancement</h3><p>A security operations support project focused on analysing cyber alerts, assessing risk and explaining recommended responses.</p><div class="tags"><span class="tag">Python</span><span class="tag">Cybersecurity</span><span class="tag">Risk analysis</span><span class="tag">RAG</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/ThreatIQX" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="data"><div class="project-visual visual-housing"><div class="mock-window"><b>CALIFORNIA HOUSING</b><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Regional insights · Power BI</small></div></div><div class="project-top"><span>04 / PROJECT</span><span>Data analytics</span></div><h3>California Housing Analysis</h3><p>An end-to-end housing data analytics project covering data cleaning, exploratory analysis and Power BI visualization.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Data cleaning</span><span class="tag">Power BI</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/California-Housing-Analysis" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="data"><div class="project-visual visual-military"><div class="mock-window"><b>GLOBAL DEFENCE INSIGHTS</b><div class="map-dots">●　 ●　●　 ●　 ●</div><div class="mock-statrow"><i></i><i></i><i></i></div><small>140+ countries · Comparative analytics</small></div></div><div class="project-top"><span>05 / PROJECT</span><span>Data analytics</span></div><h3>Unified Military Analytics & Comparison Dashboard</h3><p>An end-to-end analytics solution comparing military and economic indicators across 140+ countries using web scraping, data preparation, KPI engineering and Power BI.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">BeautifulSoup</span><span class="tag">Power BI</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/Unified-Military-Analytics-and-Comparison-Dashboard" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="web"><div class="project-visual visual-tune"><div class="mock-window"><b>♫ TUNE-TALENT</b><div class="music-wave">▂ ▅ ▃ ▇ ▄ ▆ ▂ ▅ ▇ ▃ ▆ ▄ ▂</div><div class="sequencer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Collaborate. Create. Connect.</small></div></div><div class="project-top"><span>06 / PROJECT</span><span>Web · Collaboration</span></div><h3>Tune-Talent — Music Freelancer Platform</h3><p>A full-stack music freelancing and real-time collaboration platform connecting musicians and clients, with profiles, talent discovery, hiring, and a Tone.js music sequencer.</p><div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Tone.js</span><span class="tag">Socket.io</span></div><div class="project-actions"><a class="project-link demo-link" href="https://tune-talent.vercel.app/" target="_blank" rel="noreferrer">Live demo ↗</a><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/Tune-Talent" target="_blank" rel="noreferrer">GitHub ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="ai"><div class="project-visual visual-agents"><div class="mock-window"><b>MARKETING AGENTS</b><div class="agent-nodes"><i>01<br>Strategy</i><i>02<br>SEO</i><i>03<br>Social</i></div><small>Shared persistent memory</small></div></div><div class="project-top"><span>07 / PROJECT</span><span>AI · Marketing</span></div><h3>Memory-Powered Marketing Agents</h3><p>A multi-agent marketing system in which Content Strategy, SEO & Citation, and Social Media Engagement agents share persistent marketing memory.</p><div class="tags"><span class="tag">Multi-agent AI</span><span class="tag">Persistent memory</span><span class="tag">Marketing</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/Memory-Powered-Marketing-Agents" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="ai"><div class="project-visual visual-alert"><div class="mock-window"><b>AI ALERT ASSISTANT</b><div class="chat-bubble">Explain this security alert...</div><div class="chat-bubble reply">Evidence retrieved ✓<br>Recommended response ready</div></div></div><div class="project-top"><span>08 / PROJECT</span><span>AI · Cybersecurity</span></div><h3>AI-Powered Alert Analysis & Response Assistant</h3><p>A RAG-based cybersecurity assistant that uses semantic retrieval and an LLM to explain security alerts, assess why they matter and suggest response actions.</p><div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Semantic search</span><span class="tag">LLM</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/AI-Powered-Alert-Analysis-and-Response-Assistant" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article>
+<article class="project" data-category="ai"><div class="project-visual visual-postwise"><div class="mock-window"><b>POSTWISE AI</b><div class="calendar-grid">M　T　W　T　F　S　S<br>▣　▣　▣　▣　▣　▣　▣<br>▣　▣　▣　▣　▣　▣　▣</div><small>30-day content calendar</small></div></div><div class="project-top"><span>09 / PROJECT</span><span>AI · Content</span></div><h3>PostWise AI — Social Media Content Calendar</h3><p>A full-stack AI social media management platform that generates 30-day content calendars for Instagram, LinkedIn and X, with editing, image suggestions, scheduling and platform previews.</p><div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Groq API</span><span class="tag">Tailwind CSS</span></div><div class="project-actions"><a class="project-link" href="https://github.com/dadisrilakshmisivani-lang/PostWise-AI" target="_blank" rel="noreferrer">Open GitHub repository ↗</a><a class="project-link linkedin-project" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></article></div><p class="project-count" id="projectCount">Showing 9 projects</p></section>
+<section class="content wrap" id="credentials"><div class="heading"><div class="eyebrow">LEARNING & RECOGNITION</div><h2>Certifications & achievements.</h2><p>A growing record of technical learning, academic performance and practical participation.</p></div><div class="credentials"><div class="cert-list">
+<article class="cert"><div class="cert-mark">N</div><div><h3>Foundations of R Software</h3><p>NPTEL</p><small>81 / 100</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">N</div><div><h3>Design and Analysis of Algorithms</h3><p>NPTEL</p><small>Elite certification</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">N</div><div><h3>Programming in Java</h3><p>NPTEL</p><small>Course certification</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">A</div><div><h3>AWS Cloud Practitioner</h3><p>Amazon Web Services</p><small>Certification / learning</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">A</div><div><h3>DevOps in AWS</h3><p>Amazon Web Services</p><small>Course completion</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">G</div><div><h3>AI for Everyone</h3><p>Google</p><small>Course completion</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">G</div><div><h3>Generative AI JAMS</h3><p>Google</p><small>Program participation</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">D</div><div><h3>Cyber Job Simulation</h3><p>Deloitte</p><small>Job simulation</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">M</div><div><h3>MongoDB Certification</h3><p>MongoDB</p><small>In progress</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+<article class="cert"><div class="cert-mark">S</div><div><h3>Problem-Solving Program</h3><p>Smart Interviews</p><small>Diamond certification</small></div><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn ↗</a></article>
+</div><div class="achievements"><h3>Achievements & community</h3><div class="achievement"><strong>01</strong><p>Reliance Merit Scholarship recipient, among the top 1,500 students nationwide.</p></div><div class="achievement"><strong>02</strong><p>First place among 20+ teams in a 12-hour LLM & RAG hackathon.</p></div><div class="achievement"><strong>03</strong><p>First prize among 50 teams at the national-level tech fest SITAR 2K25.</p></div><div class="achievement"><strong>04</strong><p>Recognized as a Smart Coder by Smart Interviews.</p></div><div class="achievement"><strong>05</strong><p>Active National Service Scheme (NSS) volunteer, contributing to community service activities.</p></div></div></div><p class="note">LinkedIn links open my professional profile. Individual credential post links can replace these when available.</p></section>
+<section class="content wrap" id="experience"><div class="heading"><div class="eyebrow">PRACTICAL EXPERIENCE</div><h2>Experience & contribution.</h2><p>Applying classroom learning to collaborative and practical work.</p></div><article class="experience"><div class="date">FEB 2026 — APR 2026</div><div class="exp-body"><div class="exp-title"><div><h3>Infosys SpringBoard Virtual Internship</h3><p>Data collection · Analytics · Research</p></div><span class="badge">Internship</span></div><ul><li>Collected military and economic data from multiple sources using web scraping.</li><li>Consolidated and structured information covering 140+ countries for large-scale analysis.</li><li>Performed comparative analysis to identify trends and support insights on power rankings and coalition capabilities.</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">BeautifulSoup</span><span class="tag">Power BI</span></div><a class="text-link" href="https://github.com/dadisrilakshmisivani-lang/Unified-Military-Analytics-and-Comparison-Dashboard" target="_blank" rel="noreferrer">View internship project ↗</a></div></article></section>
+<section class="content wrap" id="activities"><div class="heading"><div class="eyebrow">BEYOND THE CLASSROOM</div><h2>Research, learning & activities.</h2><p>The interests and experiences shaping the kind of technologist I want to become.</p></div><div class="activity-grid"><article class="activity"><span class="num">01</span><h3>Research interests</h3><p>Exploring trustworthy generative AI, retrieval-augmented generation, AI-assisted security and data-driven systems.</p></article><article class="activity"><span class="num">02</span><h3>Workshops & hackathons</h3><p>Participating in hands-on technical learning and collaborative hackathon experiences, including an award-winning LLM & RAG challenge.</p></article><article class="activity"><span class="num">03</span><h3>Leadership & service</h3><p>Contributing as an active National Service Scheme volunteer and taking part in initiatives focused on teamwork and social impact.</p></article></div><div class="social-update"><div><div class="eyebrow">FOLLOW MY UPDATES</div><h3>Sharing what I learn and build.</h3><p>Find my professional updates, project announcements and learning milestones on LinkedIn and GitHub.</p></div><a class="btn soft" href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">Visit LinkedIn ↗</a></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">LET'S CONNECT</div><h2>Have an opportunity<br>or an idea to discuss?</h2><p>I'm always open to connecting, learning and exploring meaningful opportunities.</p><a class="btn primary" href="mailto:dadisrilakshmisivani@gmail.com">Get in touch ↗</a><div class="contact-links"><a href="https://www.linkedin.com/in/sri-lakshmi-sivani-dadi/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/dadisrilakshmisivani-lang" target="_blank" rel="noreferrer">GitHub</a><a href="https://leetcode.com/u/23501a4411/" target="_blank" rel="noreferrer">LeetCode</a><a href="https://www.codechef.com/users/sivani2023" target="_blank" rel="noreferrer">CodeChef</a></div></div></section>
+</main><footer><a class="brand" href="#home">Sivani<span>.</span></a><p>Designed to grow along with my journey.</p><span>© 2026 Sri Lakshmi Sivani</span></footer>
+<script>const menu=document.getElementById('menu');const nav=document.getElementById('nav');menu.addEventListener('click',()=>{nav.classList.toggle('open');menu.textContent=nav.classList.contains('open')?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.textContent='☰'}));</script>
+<div class="scroll-progress" id="scrollProgress"></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+<style>
+body{background:radial-gradient(ellipse at 80% 4%,#1a2140 0,transparent 38%),var(--paper)}
+header{border-bottom-color:#26324a}.brand span,h1 span{color:#a78bfa}
+.btn.primary{background:linear-gradient(135deg,#8b5cf6,#6366f1)}.btn.soft{background:#1c2540;color:#d8ccff;border:1px solid #384365}
+.photo-wrap{perspective:1000px;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;cursor:pointer}
+.photo-wrap.is-3d{transform:rotateY(18deg) rotateX(5deg) scale(.98);box-shadow:22px 25px 60px #0009,0 0 0 1px #a78bfa55}
+.photo-wrap img{transition:filter .5s,transform .7s}.photo-wrap.is-3d img{filter:saturate(1.18) contrast(1.05);transform:scale(1.08)}
+.photo-3d{position:absolute;z-index:5;bottom:0;right:7%;border:1px solid #a78bfa66;background:#171d35;color:#e8ddff;border-radius:999px;padding:11px 16px;font:700 12px 'DM Sans';cursor:pointer;box-shadow:0 8px 24px #0005}
+.project-tools{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 22px}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid #34415e;background:#121a2e;color:#b7c2d7;border-radius:999px;padding:9px 13px;font-size:12px;cursor:pointer}.filter.active,.filter:hover{background:#6d55bb;color:#fff;border-color:#8e76dc}
+.project-search{border:1px solid #34415e;background:#121a2e;color:#fff;border-radius:10px;padding:11px 14px;min-width:210px;outline:none}.project-search:focus{border-color:#a78bfa}
+.project-count{color:#8998b2;font-size:12px;margin-top:16px}.project[hidden]{display:none}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8b5cf6,#38bdf8);z-index:99}
+.back-top{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border-radius:50%;border:1px solid #526080;background:#202b47;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:.2s;z-index:20}.back-top.show{opacity:1;pointer-events:auto}
+a:hover{color:#c4b5fd}::selection{background:#7c3aed;color:white}
+@media(max-width:680px){.project-tools{align-items:stretch}.project-search{width:100%}.photo-3d{right:4%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Portfolio visual refresh */
+:root{--paper:#f6f5f2;--ink:#172033;--muted:#687386;--white:#fff;--line:#e5e7eb;--lav:#eee9ff;--blue:#e7f3f6;--peach:#fff0e6;--yellow:#f8f2df;--violet:#6d4aff;--orange:#f08b56;--green:#e4f4ec}
+body{background:#f6f5f2!important;color:#172033}
+header{background:rgba(250,249,247,.92)!important;border-bottom:1px solid #e7e4df!important}
+nav a{color:#596579}nav a:hover{color:#6d4aff}
+.brand span,h1 span{color:#6d4aff}
+.eyebrow{color:#7055d9}.hello{color:#697386}
+h1{color:#182033} .lead{color:#667085}
+.btn.primary{background:linear-gradient(120deg,#7055f5,#3d83d9);color:#fff}
+.btn.soft{background:#fff;color:#43358c;border:1px solid #e4defb}
+.socials,.socials a{color:#6553b5}
+.hero{min-height:650px}.hero-art{background:radial-gradient(circle at 52% 48%,#e8e1ff 0,#e8e1ff 32%,transparent 33%);border-radius:36px}
+.photo-wrap{background:#e8e1ef;border:7px solid #fff;box-shadow:0 24px 70px #34305a25}
+.blob.lav{background:#dcd3ff}.blob.orange{background:#ffd8c3}
+.photo-caption{background:#fff;color:#4c5669;border:1px solid #eee8ff}
+.photo-3d{background:#fff;color:#4d3b9e;border:1px solid #ddd4ff;box-shadow:0 8px 24px #34305a18}
+section.content{padding-top:82px}.heading h2{color:#182033}.heading p,.about-text p{color:#657187}
+.facts,.experience,.social-update{background:#fff;border:1px solid #e9e8ed;box-shadow:0 10px 30px #1d25400a}
+.fact{border-bottom-color:#ececf1}.fact .symbol{background:#f0edff;color:#6348d8}
+.skills-band{background:#ecebfa!important}
+.skills-grid{gap:18px}.skill{border:1px solid #e7e3f3;box-shadow:0 10px 25px #2020400a}
+.skill:nth-child(1){background:#fff0e8}.skill:nth-child(2){background:#eeeaff}.skill:nth-child(3){background:#e7f4f6}.skill:nth-child(4){background:#f8f2df}
+.skill h3{color:#202b40}.tag{background:#ffffffd9;color:#4b5870;border-color:#ffffff}
+.projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.project{padding:0 0 23px;overflow:hidden;background:#fff!important;border:1px solid #e8e8ee;border-radius:18px;min-height:0;box-shadow:0 12px 32px #1720330b;transition:transform .25s,box-shadow .25s}
+.project:hover{transform:translateY(-6px);box-shadow:0 22px 44px #17203316}
+.project-top,.project h3,.project p,.project>.tags,.project>.project-link,.project>.project-actions{margin-left:24px;margin-right:24px}
+.project-top{margin-top:19px;color:#7764bd}
+.project h3{margin-top:15px;color:#1d2940}.project p{color:#657187}
+.project .tags{margin-bottom:17px}.project-link{color:#6248c9;border-top:1px solid #eeeef2}
+.project-actions{display:flex;gap:20px;flex-wrap:wrap;margin-top:auto}
+.project-actions .project-link{margin:0;padding-top:14px}.project-actions .demo-link{color:#087d70}
+.project-visual{height:185px;padding:22px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mock-window{width:100%;max-width:390px;min-height:130px;background:#ffffffd9;border:1px solid #ffffff;border-radius:13px;padding:17px 19px;box-shadow:0 12px 30px #26304a17;color:#25324b;position:relative;overflow:hidden}
+.mock-window>b{font:800 12px Manrope,sans-serif;letter-spacing:.4px}
+.mock-window small{display:block;margin-top:10px;color:#68748a;font-size:10px}
+.mock-window i{display:inline-block}
+.visual-pricing{background:linear-gradient(125deg,#e9e2ff,#d7e9ff)}.visual-pricing .mock-window{text-align:center}.mock-window>i{width:6px;height:6px;background:#b8accf;border-radius:50%;margin-right:4px}.mock-window>i:nth-child(3){margin-right:35%}.mock-window> b{display:block;margin:12px}.mock-price strong{font:800 27px Manrope;color:#5c43c9}.mock-price span{font-size:10px;color:#758099}.mock-pill{display:inline-block;background:#eeeaff;color:#654dc4;padding:7px 14px;border-radius:30px;font-size:10px;margin-top:9px}
+.visual-complaints{background:linear-gradient(125deg,#d9f0ef,#e8e7ff)}.visual-complaints .mock-window{display:flex;gap:13px}.mock-sidebar{width:22%;background:#293c58;border-radius:7px}.mock-content{flex:1}.mock-statrow{display:flex;gap:8px;margin:16px 0}.mock-statrow i{height:30px;flex:1;border-radius:6px;background:#dfe8fb}.mock-lines{height:8px;background:#e8ebf3;border-radius:8px;margin:10px 0}.mock-lines.short{width:65%}
+.visual-threat{background:linear-gradient(125deg,#182d45,#354d72)}.visual-threat .mock-window{background:#14263b;color:#e8f3ff;border-color:#38506b}.threat-score{font:800 31px Manrope;color:#ffb66e;margin:12px 0}.threat-score span{font:700 9px DM Sans;color:#ff9b78}.threat-bars{display:flex;gap:5px;height:23px;align-items:end}.threat-bars i{width:12%;height:90%;background:#f08b56;border-radius:4px}.threat-bars i:nth-child(2){height:55%;background:#f5c46d}.threat-bars i:nth-child(3){height:75%;background:#63c6b0}
+.visual-housing{background:linear-gradient(125deg,#dff1e9,#dcecff)}.chart-bars{height:76px;display:flex;align-items:end;gap:10px;margin-top:12px;border-bottom:1px solid #cbd7df}.chart-bars i{width:11%;background:linear-gradient(#4b9d91,#83c6ae);border-radius:5px 5px 0 0}.chart-bars i:nth-child(1){height:40%}.chart-bars i:nth-child(2){height:65%}.chart-bars i:nth-child(3){height:52%}.chart-bars i:nth-child(4){height:85%}.chart-bars i:nth-child(5){height:72%}.chart-bars i:nth-child(6){height:95%}.chart-bars i:nth-child(7){height:61%}
+.visual-military{background:linear-gradient(125deg,#e5e8f6,#d5e8f0)}.map-dots{font-size:26px;letter-spacing:8px;color:#568f9e;margin:17px 0}
+.visual-tune{background:linear-gradient(125deg,#ffe1ec,#e5dcff)}.visual-tune .mock-window{background:#241d3d;color:#fff}.music-wave{font-size:24px;letter-spacing:3px;color:#e6a9d0;margin:15px 0}.sequencer{display:flex;gap:5px}.sequencer i{height:15px;flex:1;border-radius:3px;background:#7658b9}.sequencer i:nth-child(3n){background:#ed9cc5}.visual-tune small{color:#d6c8f2}
+.visual-agents{background:linear-gradient(125deg,#e8e3ff,#d7eaf6)}.agent-nodes{display:flex;gap:8px;margin:20px 0 12px}.agent-nodes i{flex:1;text-align:center;background:#eeeaff;border:1px solid #ded5ff;padding:12px 3px;border-radius:8px;color:#5c4aa2;font-size:10px;font-style:normal}
+.visual-alert{background:linear-gradient(125deg,#e0edf8,#e9e3ff)}.chat-bubble{padding:10px 13px;border-radius:10px;background:#eeeaff;color:#51438f;font-size:10px;margin-top:12px;width:85%}.chat-bubble.reply{background:#e4f5ec;color:#23715b;margin-left:auto}
+.visual-postwise{background:linear-gradient(125deg,#ffe8d9,#e7e1ff)}.calendar-grid{font:700 13px/2.1 Manrope;color:#6c54c8;background:#f2efff;border-radius:8px;padding:10px;margin-top:13px}
+.credentials{gap:28px}.cert{background:#fff!important;border:1px solid #ececf1}.achievements{background:#f0edff}.achievement{border-bottom-color:#ddd7f0}.achievement p{color:#596579}
+.experience{border-radius:18px}.date{color:#6d54d8}.badge{background:#e4f5eb;color:#25765e}
+.activity{border:1px solid #e8e6f0;box-shadow:0 10px 26px #1720330a}.activity:nth-child(1){background:#e6f2f6}.activity:nth-child(2){background:#f8f0dc}.activity:nth-child(3){background:#fcebe5}.activity h3{color:#26334b}.activity p{color:#667186}
+.social-update{background:#fff!important}.contact{background:linear-gradient(125deg,#211d45,#354b78);color:#fff}.contact p{color:#d2d7e9}.contact .eyebrow{color:#c4b7ff}.contact-links a{color:#e3ddff}
+footer p,footer span{color:#707b8d}.back-top{background:#5c46c7;border:0}
+.project-tools .filter{background:#fff;color:#566176;border-color:#e2e2eb}.project-tools .filter.active,.project-tools .filter:hover{background:#6d4aff;color:#fff;border-color:#6d4aff}.project-search{background:#fff;color:#253047;border-color:#e2e2eb}
+@media(max-width:680px){.projects{grid-template-columns:1fr}.hero-art{background:radial-gradient(circle at 52% 48%,#e8e1ff 0,#e8e1ff 32%,transparent 33%)}}
+</style>
+<script>
+const filters=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.project')],search=document.getElementById('projectSearch');let category='all';
+function applyProjectFilters(){const q=(search?.value||'').toLowerCase();let n=0;cards.forEach(c=>{const ok=(category==='all'||c.dataset.category===category)&&c.innerText.toLowerCase().includes(q);c.hidden=!ok;if(ok)n++;});if(document.getElementById('projectCount'))document.getElementById('projectCount').textContent='Showing '+n+' of '+cards.length+' projects';}
+filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.filter;applyProjectFilters();}));search?.addEventListener('input',applyProjectFilters);
+const progress=document.getElementById('scrollProgress'),topBtn=document.getElementById('backTop');
+window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';topBtn.classList.toggle('show',scrollY>500);},{passive:true});topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+</script>
+<style id="final-visual-fix">
+/* Final overrides are deliberately last so earlier theme rules cannot undo them. */
+:root{--paper:#f3e8eb;--ink:#35232a;--muted:#75616a;--line:#e3cdd4;--lav:#f0dfe5;--blue:#e9dce1;--peach:#f5e3df;--yellow:#f3e9df;--violet:#95566b}
+html,body{background:#f3e8eb!important;color:#35232a!important}
+body{background:linear-gradient(135deg,#f6edef 0%,#f0e2e7 58%,#f7eff0 100%)!important}
+header{background:rgba(248,241,243,.97)!important;border-bottom:1px solid #e3cdd4!important}
+nav a{color:#725e67!important}nav a:hover,.brand span,h1 span,.eyebrow{color:#95566b!important}
+h1,.heading h2{color:#35232a!important}.hello,.lead,.heading p,.about-text p{color:#75616a!important}
+.hero{width:min(1240px,92%);grid-template-columns:minmax(300px,.82fr) minmax(0,1.18fr)!important;gap:34px!important;padding-top:48px!important}
+.hero-art{grid-column:1;grid-row:1;height:500px!important;min-width:0;background:radial-gradient(circle at 50% 50%,#ead5dc 0,#ead5dc 35%,transparent 36%)!important}
+.hero-copy{grid-column:2;grid-row:1;min-width:0}
+.photo-wrap{width:min(390px,82%)!important;height:450px!important;border-radius:24px!important;border:7px solid #fffaf9!important;background:#ead5dc!important;box-shadow:0 22px 55px #6b3b4b24!important;overflow:hidden}
+.photo-wrap img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 18%!important;transform:none!important;filter:none!important}
+.blob.lav{width:340px!important;height:340px!important;background:#dfc0cb!important;right:5%!important;top:54px!important}
+.blob.orange{width:84px!important;height:84px!important;background:#e8c3b4!important;right:2%!important;bottom:36px!important}
+.photo-caption{left:4%!important;bottom:16px!important;background:#fffaf9!important;color:#684c57!important;border:1px solid #ead8de!important}
+.btn.primary{background:#95566b!important;color:#fff!important}.btn.soft{background:#fff9fa!important;color:#754253!important;border:1px solid #e3cdd4!important}
+.socials,.socials a{color:#895166!important}
+.facts,.experience,.social-update{background:#fff9fa!important;border:1px solid #e7d5db!important}
+.skills-band{background:#ead9df!important}
+.skill:nth-child(1){background:#f7e9e5!important}.skill:nth-child(2){background:#f0e3e8!important}.skill:nth-child(3){background:#e8e9e5!important}.skill:nth-child(4){background:#f2e9df!important}
+.project{background:#fffaf9!important;border-color:#e6d4da!important}
+.project-tools .filter{background:#fff9fa!important;color:#725c66!important;border-color:#e3cdd4!important}
+.project-tools .filter.active,.project-tools .filter:hover{background:#95566b!important;color:#fff!important;border-color:#95566b!important}
+.project-search{background:#fff9fa!important;color:#35232a!important;border-color:#e3cdd4!important}
+.credentials{display:block!important}.cert-list{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
+.cert{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:12px!important;min-height:176px!important;padding:20px!important;background:#fffaf9!important;border:1px solid #e6d4da!important}
+.cert-mark{background:#f0dfe5!important;color:#95566b!important}.cert h3{color:#49313b!important}.cert p{color:#806c75!important}.cert small,.cert a{color:#95566b!important}.cert a{margin:0!important;margin-top:auto!important}
+.achievements{margin-top:22px!important;background:#ead9df!important;border:1px solid #dfc5ce!important}
+.contact{background:#8e5267!important}.back-top{background:#95566b!important}
+@media(max-width:900px){.hero{grid-template-columns:minmax(240px,.8fr) minmax(0,1.2fr)!important;gap:20px!important}.hero-art{height:420px!important}.photo-wrap{height:390px!important}.cert-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:680px){.hero{grid-template-columns:1fr!important;gap:12px!important;padding-top:32px!important}.hero-art{grid-column:1;grid-row:1;height:360px!important}.hero-copy{grid-column:1;grid-row:2}.photo-wrap{height:330px!important;width:245px!important}.blob.lav{width:290px!important;height:290px!important;right:calc(50% - 145px)!important;top:12px!important}.blob.orange{right:10%!important;bottom:8px!important}.cert-list{grid-template-columns:1fr!important}.skills-band{background:#ead9df!important}}
+</style>
+
+<style id="reference-inspired-final">
+:root{--paper:#2b0d18;--ink:#fff0f1;--muted:#d8bfc5;--line:#633041;--lav:#542536;--blue:#3b2430;--peach:#6a3446;--yellow:#63412f;--violet:#e99caf}
+html,body{background:#2b0d18!important;color:#fff0f1!important}
+body{background:radial-gradient(ellipse at 15% 22%,#5a2035 0,transparent 42%),radial-gradient(ellipse at 82% 68%,#46182a 0,transparent 42%),linear-gradient(120deg,#35101f,#260b15 70%)!important}
+header{background:rgba(39,10,21,.96)!important;border-bottom:1px solid #633041!important}
+.brand{color:#fff0f1!important} .brand span,nav a:hover,.eyebrow{color:#e99caf!important}
+nav a{color:#ead8dd!important}.nav-cta{border-color:#a85d74!important;color:#ffe7ec!important}
+.hero{width:min(1240px,92%)!important;min-height:680px!important;grid-template-columns:minmax(270px,.78fr) minmax(0,1.22fr)!important;gap:58px!important;align-items:center!important;padding:52px 0 80px!important}
+.hero-art{grid-column:1!important;grid-row:1!important;position:relative!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:18px!important;min-width:0!important;height:auto!important;min-height:500px!important;background:none!important}
+.hero-copy{grid-column:2!important;grid-row:1!important;min-width:0!important}
+.photo-wrap{position:relative!important;z-index:2!important;width:min(340px,88%)!important;height:420px!important;border:2px solid #d58a9f!important;border-radius:24px!important;overflow:hidden!important;background:#542536!important;box-shadow:0 20px 55px #12040a88!important;transform:none!important}
+.photo-wrap img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 18%!important;filter:none!important;transform:none!important}
+.blob.lav{width:330px!important;height:330px!important;top:50%!important;left:50%!important;right:auto!important;transform:translate(-50%,-50%)!important;background:#542536!important;opacity:.85!important}
+.blob.orange{width:92px!important;height:92px!important;right:5%!important;bottom:7%!important;background:#a95e72!important;opacity:.8!important}
+.photo-caption{position:relative!important;z-index:3!important;left:auto!important;bottom:auto!important;margin-top:-3px!important;background:#482031!important;color:#fbe6eb!important;border:1px solid #875064!important}
+.hello{color:#e9cbd3!important}.full-name{color:#fff0f1!important;font-family:Manrope,'DM Sans',sans-serif!important;letter-spacing:-2.5px!important;line-height:1.04!important}
+.lead,.socials{color:#ddc5cc!important}.socials a{color:#f0aabc!important}
+.btn.primary{background:linear-gradient(135deg,#e9a3b4,#d47e96)!important;color:#35101f!important;border:1px solid #efb8c5!important}
+.btn.soft{background:transparent!important;color:#ffe7ec!important;border:1px solid #b9788c!important}
+.heading h2{color:#fff0f1!important}.heading p,.about-text p{color:#d8bfc5!important}
+.facts,.experience,.social-update{background:#482031!important;border:1px solid #633041!important}
+.fact{border-bottom-color:#633041!important}.fact .symbol{background:#633041!important;color:#f4b6c5!important}
+.skills-band{background:linear-gradient(180deg,#2b0d18,#3b1425 50%,#2b0d18)!important}
+.skill{border:1px solid #744354!important}.skill:nth-child(1){background:#542536!important}.skill:nth-child(2){background:#492337!important}.skill:nth-child(3){background:#34303a!important}.skill:nth-child(4){background:#59402f!important}
+.skill h3{color:#fff0f1!important}.tag{background:#603047!important;color:#ffe7ec!important;border-color:#875064!important}
+.project{background:#482031!important;border:1px solid #744354!important;box-shadow:0 12px 28px #16071044!important}
+.project:hover{border-color:#c27b91!important;transform:translateY(-4px)!important}
+.project h3{color:#fff0f1!important}.project p{color:#d8bfc5!important}.project-top{color:#efa9ba!important}
+.project-actions{display:flex!important;flex-wrap:wrap!important;gap:8px 16px!important;position:relative!important;z-index:3!important}
+.project-actions a,.project-link{color:#f3b5c4!important;pointer-events:auto!important;cursor:pointer!important}
+.project-link{border-top-color:#633041!important}
+.project-tools .filter{background:#482031!important;color:#f4dce3!important;border-color:#744354!important}
+.project-tools .filter.active,.project-tools .filter:hover{background:#d98da2!important;color:#35101f!important;border-color:#e9b1bf!important}
+.project-search{background:#482031!important;color:#fff0f1!important;border-color:#744354!important}
+.credentials{display:block!important}.cert-list{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
+.cert{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:12px!important;min-height:176px!important;padding:20px!important;background:#482031!important;border:1px solid #744354!important}
+.cert-mark{background:#633047!important;color:#f4b6c5!important}.cert h3{color:#fff0f1!important}.cert p{color:#d8bfc5!important}.cert small,.cert a{color:#f0aabc!important}.cert a{margin:0!important;margin-top:auto!important}
+.achievements{margin-top:22px!important;background:#512638!important;border:1px solid #744354!important}.achievements h3{color:#fff0f1!important}.achievement{border-bottom-color:#744354!important}.achievement p{color:#e5cbd3!important}
+.activity{border:1px solid #744354!important}.activity:nth-child(1){background:#34303a!important}.activity:nth-child(2){background:#59402f!important}.activity:nth-child(3){background:#542536!important}.activity h3{color:#fff0f1!important}.activity p{color:#e5cbd3!important}
+.contact{background:linear-gradient(125deg,#481b2d,#71364c)!important;color:#fff0f1!important}.contact p{color:#f6dce3!important}.contact-links a{color:#ffe8ed!important}
+footer p,footer span{color:#d8bfc5!important}.back-top{background:#a95e77!important;border:1px solid #d98da2!important}
+.scroll-progress{background:linear-gradient(90deg,#d98da2,#f0b3c2)!important}
+::selection{background:#d98da2!important;color:#35101f!important}
+@media(max-width:900px){.hero{grid-template-columns:minmax(230px,.8fr) minmax(0,1.2fr)!important;gap:28px!important}.photo-wrap{height:370px!important}.cert-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:680px){.hero{grid-template-columns:1fr!important;gap:8px!important;padding-top:30px!important}.hero-art{grid-column:1!important;grid-row:1!important;min-height:0!important;padding:12px 0!important}.hero-copy{grid-column:1!important;grid-row:2!important}.photo-wrap{width:245px!important;height:320px!important}.cert-list{grid-template-columns:1fr!important}.skills-band{background:#3b1425!important}}
+</style>
+
+<style id="full-reference-floral-theme">
+.brand{display:inline-flex!important;align-items:center!important;gap:9px!important;color:#fff0f1!important;font-family:Georgia,serif!important;font-size:21px!important;letter-spacing:.1px!important}
+.brand-flower{width:29px!important;height:29px!important;flex:none;color:#e99caf}
+.brand-name{color:#fff0f1!important}
+.hero{position:relative!important;overflow:hidden!important}
+.hero-art{isolation:isolate!important}
+.hero-flower{position:absolute!important;z-index:1!important;right:-62px!important;top:18px!important;width:190px!important;height:300px!important;color:#d98298!important;opacity:.72!important;pointer-events:none!important}
+.hero-flower svg{width:100%;height:100%;overflow:visible}
+.photo-wrap{z-index:2!important}
+.blob.lav{z-index:0!important}
+.blob.orange{z-index:0!important}
+.hero:after{content:"";position:absolute;z-index:0;pointer-events:none;left:-7%;right:-7%;bottom:-15px;height:118px;background:radial-gradient(ellipse at 66% 100%,transparent 0 39%,rgba(177,74,105,.38) 39.5% 40.3%,transparent 41%),radial-gradient(ellipse at 84% 120%,transparent 0 49%,rgba(177,74,105,.22) 49.5% 50.2%,transparent 51%);opacity:.85}
+.hero-copy{position:relative;z-index:2}
+.hero .scroll{position:relative;z-index:3}
+body{background:radial-gradient(ellipse at 12% 18%,#5b2036 0,transparent 40%),radial-gradient(ellipse at 86% 60%,#461829 0,transparent 44%),linear-gradient(120deg,#35101f,#260b15 72%)!important}
+header{background:rgba(39,10,21,.96)!important}
+@media(max-width:900px){.hero-flower{right:-45px;width:135px;height:250px;opacity:.48}}
+@media(max-width:680px){.brand{font-size:18px!important}.brand-flower{width:25px!important;height:25px!important}.hero-flower{right:-20px;top:0;width:100px;height:190px;opacity:.35}}
+</style>
+
+<style id="portfolio-visual-cohesion">
+/* Project preview illustrations use the same burgundy system as the page */
+.project-visual{background:linear-gradient(135deg,#552638,#32121f)!important;border-bottom:1px solid #794457!important}
+.mock-window{background:linear-gradient(145deg,#51283a,#381927)!important;border:1px solid #875064!important;color:#fff0f1!important;box-shadow:0 12px 30px #17071055!important}
+.mock-window>b,.mock-window small{color:#f5dce3!important}
+.mock-window small{opacity:.82}
+.mock-window>i{background:#d98da2!important}
+.mock-price strong{color:#f2aabd!important}
+.mock-price span{color:#e1c2cc!important}
+.mock-pill{background:#7a4055!important;color:#fff0f1!important}
+.mock-sidebar{background:#6c394e!important}
+.mock-statrow i{background:#9a6074!important}
+.mock-lines{background:#875064!important}
+.threat-score{color:#f3b0c0!important}.threat-score span{color:#f6d3db!important}
+.threat-bars i,.threat-bars i:nth-child(2),.threat-bars i:nth-child(3),.threat-bars i:nth-child(4){background:#d98da2!important}
+.chart-bars{border-bottom-color:#a66b7e!important}
+.chart-bars i{background:linear-gradient(#e7a2b4,#9e5a72)!important}
+.map-dots{color:#e9a8b9!important}
+.music-wave{color:#f0b4c2!important}
+.sequencer i,.sequencer i:nth-child(3n){background:#a85d77!important}
+.agent-nodes i{background:#6a394d!important;border-color:#a56a7e!important;color:#ffe8ed!important}
+.chat-bubble{background:#6a394d!important;color:#fff0f1!important}
+.chat-bubble.reply{background:#895267!important;color:#fff0f1!important}
+.calendar-grid{background:#63364a!important;color:#ffe8ed!important}
+.project{background:#482031!important;border-color:#744354!important}
+.project h3{color:#fff0f1!important}.project p{color:#e0c8d0!important}
+@media(max-width:680px){.project-visual{background:linear-gradient(135deg,#552638,#32121f)!important}}
+</style>
+
+<style id="distinct-project-visual-identities">
+/* Give every project preview its own visual identity while keeping the burgundy site shell. */
+.project{position:relative;overflow:hidden;border-color:#744354!important}
+.project:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;opacity:.95;z-index:2}
+.project:has(.visual-pricing):before{background:#d9a0ad}
+.project:has(.visual-complaints):before{background:#86b9b2}
+.project:has(.visual-threat):before{background:#e5a06e}
+.project:has(.visual-housing):before{background:#9dc5a8}
+.project:has(.visual-military):before{background:#9db4d8}
+.project:has(.visual-tune):before{background:#c29ad9}
+.project:has(.visual-agents):before{background:#8bc7ad}
+.project:has(.visual-alert):before{background:#8eb9d7}
+.project:has(.visual-postwise):before{background:#e1b28a}
+.project-visual{height:205px!important;position:relative!important;padding:24px!important;transition:filter .25s ease}
+.visual-pricing{background:linear-gradient(135deg,#5b2b43,#342033)!important}
+.visual-pricing .mock-window{background:linear-gradient(145deg,#fff4f3,#f4dfe5)!important;color:#422638!important}
+.visual-pricing .mock-window>b{color:#422638!important}.visual-pricing .mock-price strong{color:#9b4565!important}.visual-pricing .mock-pill{background:#f0d4df!important;color:#83415e!important}
+.visual-complaints{background:linear-gradient(135deg,#173d43,#244b52)!important}
+.visual-complaints .mock-window{background:#e8f4f0!important;color:#203b3d!important}.visual-complaints .mock-window>b{color:#203b3d!important}.visual-complaints .mock-sidebar{background:#315e62!important}.visual-complaints .mock-statrow i{background:#b6d9ce!important}.visual-complaints .mock-lines{background:#d1e4dc!important}
+.visual-threat{background:radial-gradient(circle at 82% 20%,#7b3a35,#321a2a 64%)!important}
+.visual-threat .mock-window{background:linear-gradient(145deg,#351d2b,#211a29)!important;border-color:#9b5c59!important;color:#ffe9e3!important}
+.visual-threat .mock-window>b{color:#ffddd2!important;letter-spacing:1px}.visual-threat .threat-score{font-size:38px!important;color:#ffad79!important}.visual-threat .threat-score span{color:#ffd3a9!important}.visual-threat .threat-bars i{background:#e97865!important}.visual-threat .threat-bars i:nth-child(2){background:#efb46e!important}.visual-threat .threat-bars i:nth-child(3){background:#d98d79!important}.visual-threat .threat-bars i:nth-child(4){background:#a94f58!important}.visual-threat .mock-window small{color:#e4bdba!important}
+.visual-housing{background:linear-gradient(135deg,#1e493e,#294a49)!important}.visual-housing .mock-window{background:#eaf3e8!important;color:#29483e!important}.visual-housing .mock-window>b{color:#29483e!important}.visual-housing .chart-bars i{background:linear-gradient(#4c9a79,#a4c9a4)!important}
+.visual-military{background:linear-gradient(135deg,#253858,#35415c)!important}.visual-military .mock-window{background:#e9edf5!important;color:#293a56!important}.visual-military .mock-window>b{color:#293a56!important}.visual-military .map-dots{color:#557ca7!important}
+.visual-tune{background:linear-gradient(135deg,#41294f,#27203e)!important}.visual-tune .mock-window{background:linear-gradient(145deg,#241b38,#352347)!important;border-color:#86639b!important;color:#fff0ff!important}.visual-tune .mock-window>b{color:#ffe8fb!important}.visual-tune .music-wave{color:#e3a7d5!important}.visual-tune .sequencer i{background:#7651a0!important}.visual-tune .sequencer i:nth-child(3n){background:#d28ac0!important}
+.visual-agents{background:radial-gradient(circle at 50% 50%,#285b51,#173a37 72%)!important}
+.visual-agents .mock-window{background:linear-gradient(145deg,#e7f3e9,#d6e9df)!important;border-color:#8cbba5!important;color:#254a3c!important}
+.visual-agents .mock-window>b{color:#254a3c!important;letter-spacing:1px}
+.visual-agents .agent-nodes{gap:10px!important;margin:23px 0 14px!important}
+.visual-agents .agent-nodes i{background:#c5e1d2!important;border:1px solid #8cbba5!important;color:#245443!important;font-weight:700!important}
+.visual-agents .mock-window small{color:#477561!important}
+.visual-alert{background:linear-gradient(135deg,#203d58,#29304c)!important}.visual-alert .mock-window{background:#e7eef5!important;color:#273d56!important}.visual-alert .mock-window>b{color:#273d56!important}.visual-alert .chat-bubble{background:#cbddeb!important;color:#27445e!important}.visual-alert .chat-bubble.reply{background:#cde4dc!important;color:#27594c!important}
+.visual-postwise{background:linear-gradient(135deg,#60402e,#392538)!important}.visual-postwise .mock-window{background:#fff0e4!important;color:#573b30!important}.visual-postwise .mock-window>b{color:#573b30!important}.visual-postwise .calendar-grid{background:#f1d9c7!important;color:#8c5a46!important}
+.project-top span:first-child{letter-spacing:1.1px}
+.project:has(.visual-threat) .project-top span:last-child{color:#f0a477!important}
+.project:has(.visual-agents) .project-top span:last-child{color:#8bc7ad!important}
+.project:has(.visual-alert) .project-top span:last-child{color:#8eb9d7!important}
+.project:has(.visual-tune) .project-top span:last-child{color:#c29ad9!important}
+.project:has(.visual-housing) .project-top span:last-child{color:#9dc5a8!important}
+.project:has(.visual-military) .project-top span:last-child{color:#9db4d8!important}
+.project:has(.visual-complaints) .project-top span:last-child{color:#86b9b2!important}
+.project:has(.visual-postwise) .project-top span:last-child{color:#e1b28a!important}
+@media(max-width:680px){.project-visual{height:185px!important;padding:16px!important}}
+</style>
+</body></html>
