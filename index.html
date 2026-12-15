@@ -360,4 +360,49 @@ header{background:rgba(39,10,21,.96)!important}
 .project h3{color:#fff0f1!important}.project p{color:#e0c8d0!important}
 @media(max-width:680px){.project-visual{background:linear-gradient(135deg,#552638,#32121f)!important}}
 </style>
+
+<style id="distinct-project-visual-identities">
+/* Give every project preview its own visual identity while keeping the burgundy site shell. */
+.project{position:relative;overflow:hidden;border-color:#744354!important}
+.project:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;opacity:.95;z-index:2}
+.project:has(.visual-pricing):before{background:#d9a0ad}
+.project:has(.visual-complaints):before{background:#86b9b2}
+.project:has(.visual-threat):before{background:#e5a06e}
+.project:has(.visual-housing):before{background:#9dc5a8}
+.project:has(.visual-military):before{background:#9db4d8}
+.project:has(.visual-tune):before{background:#c29ad9}
+.project:has(.visual-agents):before{background:#8bc7ad}
+.project:has(.visual-alert):before{background:#8eb9d7}
+.project:has(.visual-postwise):before{background:#e1b28a}
+.project-visual{height:205px!important;position:relative!important;padding:24px!important;transition:filter .25s ease}
+.visual-pricing{background:linear-gradient(135deg,#5b2b43,#342033)!important}
+.visual-pricing .mock-window{background:linear-gradient(145deg,#fff4f3,#f4dfe5)!important;color:#422638!important}
+.visual-pricing .mock-window>b{color:#422638!important}.visual-pricing .mock-price strong{color:#9b4565!important}.visual-pricing .mock-pill{background:#f0d4df!important;color:#83415e!important}
+.visual-complaints{background:linear-gradient(135deg,#173d43,#244b52)!important}
+.visual-complaints .mock-window{background:#e8f4f0!important;color:#203b3d!important}.visual-complaints .mock-window>b{color:#203b3d!important}.visual-complaints .mock-sidebar{background:#315e62!important}.visual-complaints .mock-statrow i{background:#b6d9ce!important}.visual-complaints .mock-lines{background:#d1e4dc!important}
+.visual-threat{background:radial-gradient(circle at 82% 20%,#7b3a35,#321a2a 64%)!important}
+.visual-threat .mock-window{background:linear-gradient(145deg,#351d2b,#211a29)!important;border-color:#9b5c59!important;color:#ffe9e3!important}
+.visual-threat .mock-window>b{color:#ffddd2!important;letter-spacing:1px}.visual-threat .threat-score{font-size:38px!important;color:#ffad79!important}.visual-threat .threat-score span{color:#ffd3a9!important}.visual-threat .threat-bars i{background:#e97865!important}.visual-threat .threat-bars i:nth-child(2){background:#efb46e!important}.visual-threat .threat-bars i:nth-child(3){background:#d98d79!important}.visual-threat .threat-bars i:nth-child(4){background:#a94f58!important}.visual-threat .mock-window small{color:#e4bdba!important}
+.visual-housing{background:linear-gradient(135deg,#1e493e,#294a49)!important}.visual-housing .mock-window{background:#eaf3e8!important;color:#29483e!important}.visual-housing .mock-window>b{color:#29483e!important}.visual-housing .chart-bars i{background:linear-gradient(#4c9a79,#a4c9a4)!important}
+.visual-military{background:linear-gradient(135deg,#253858,#35415c)!important}.visual-military .mock-window{background:#e9edf5!important;color:#293a56!important}.visual-military .mock-window>b{color:#293a56!important}.visual-military .map-dots{color:#557ca7!important}
+.visual-tune{background:linear-gradient(135deg,#41294f,#27203e)!important}.visual-tune .mock-window{background:linear-gradient(145deg,#241b38,#352347)!important;border-color:#86639b!important;color:#fff0ff!important}.visual-tune .mock-window>b{color:#ffe8fb!important}.visual-tune .music-wave{color:#e3a7d5!important}.visual-tune .sequencer i{background:#7651a0!important}.visual-tune .sequencer i:nth-child(3n){background:#d28ac0!important}
+.visual-agents{background:radial-gradient(circle at 50% 50%,#285b51,#173a37 72%)!important}
+.visual-agents .mock-window{background:linear-gradient(145deg,#e7f3e9,#d6e9df)!important;border-color:#8cbba5!important;color:#254a3c!important}
+.visual-agents .mock-window>b{color:#254a3c!important;letter-spacing:1px}
+.visual-agents .agent-nodes{gap:10px!important;margin:23px 0 14px!important}
+.visual-agents .agent-nodes i{background:#c5e1d2!important;border:1px solid #8cbba5!important;color:#245443!important;font-weight:700!important}
+.visual-agents .mock-window small{color:#477561!important}
+.visual-alert{background:linear-gradient(135deg,#203d58,#29304c)!important}.visual-alert .mock-window{background:#e7eef5!important;color:#273d56!important}.visual-alert .mock-window>b{color:#273d56!important}.visual-alert .chat-bubble{background:#cbddeb!important;color:#27445e!important}.visual-alert .chat-bubble.reply{background:#cde4dc!important;color:#27594c!important}
+.visual-postwise{background:linear-gradient(135deg,#60402e,#392538)!important}.visual-postwise .mock-window{background:#fff0e4!important;color:#573b30!important}.visual-postwise .mock-window>b{color:#573b30!important}.visual-postwise .calendar-grid{background:#f1d9c7!important;color:#8c5a46!important}
+.project-top span:first-child{letter-spacing:1.1px}
+.project:has(.visual-threat) .project-top span:last-child{color:#f0a477!important}
+.project:has(.visual-agents) .project-top span:last-child{color:#8bc7ad!important}
+.project:has(.visual-alert) .project-top span:last-child{color:#8eb9d7!important}
+.project:has(.visual-tune) .project-top span:last-child{color:#c29ad9!important}
+.project:has(.visual-housing) .project-top span:last-child{color:#9dc5a8!important}
+.project:has(.visual-military) .project-top span:last-child{color:#9db4d8!important}
+.project:has(.visual-complaints) .project-top span:last-child{color:#86b9b2!important}
+.project:has(.visual-postwise) .project-top span:last-child{color:#e1b28a!important}
+@media(max-width:680px){.project-visual{height:185px!important;padding:16px!important}}
+</style>
 </body></html>
